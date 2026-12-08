@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Abhiram Vaidya — Software Engineer</title>
+  <desc id="desc">A dark, modern technology banner with abstract terminal and system-network motifs.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101827"/>
+      <stop offset="1" stop-color="#172b3c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#54d6c8"/>
+      <stop offset="1" stop-color="#63a8ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#9bb4c8" stroke-opacity=".10" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#grid)"/>
+  <circle cx="1030" cy="60" r="180" fill="#4fa9bd" opacity=".08"/>
+  <circle cx="1110" cy="270" r="150" fill="#658cff" opacity=".09"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".55">
+    <path d="M770 72h120l42 42h130"/>
+    <path d="M820 160h92l35-35h135"/>
+    <path d="M780 246h150l42-42h130"/>
+    <circle cx="770" cy="72" r="5" fill="#54d6c8"/>
+    <circle cx="1062" cy="114" r="5" fill="#63a8ff"/>
+    <circle cx="1082" cy="125" r="5" fill="#63a8ff"/>
+    <circle cx="1107" cy="204" r="5" fill="#54d6c8"/>
+    <circle cx="780" cy="246" r="5" fill="#54d6c8"/>
+  </g>
+  <g transform="translate(820 88)" opacity=".85">
+    <rect x="0" y="0" width="275" height="150" rx="12" fill="#0b1320" stroke="#5b8097" stroke-opacity=".6"/>
+    <circle cx="19" cy="18" r="4" fill="#ff7b72"/><circle cx="34" cy="18" r="4" fill="#f5c26b"/><circle cx="49" cy="18" r="4" fill="#67d6a3"/>
+    <path d="M20 54l12 10-12 10M43 74h76M20 102h145M20 122h112" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="72" y="125" fill="#f4f7fb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="43" font-weight="700">ABHIRAM VAIDYA</text>
+  <rect x="74" y="151" width="74" height="4" rx="2" fill="url(#accent)"/>
+  <text x="72" y="194" fill="#c9d7e5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="500">Software Engineer</text>
+  <text x="72" y="228" fill="#91a9bc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Linux  •  Kernel Engineering  •  Open Source</text>
+</svg>
