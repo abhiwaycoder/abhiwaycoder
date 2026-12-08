@@ -1,18 +1,20 @@
+![Abhiram Vaidya — Software Engineer | Linux & Kernel Engineering](https://raw.githubusercontent.com/abhiwaycoder/abhiwaycoder/main/assets/profile-banner.svg)
+
 # Hi, I'm Abhiram Vaidya 👋
 
 **Software Engineer | Linux & Kernel Engineering**
 
-I’m a software engineer at **Red Hat**, working on enterprise Linux systems and kernel-related engineering. My work focuses on troubleshooting, root-cause analysis, security fixes, and maintaining reliable RHEL environments.
+I’m a software engineer at **Red Hat**, working on enterprise Linux systems and kernel-related engineering. My work involves troubleshooting, root-cause analysis, security fixes, kernel patch backporting, and maintaining reliable RHEL environments.
 
 I enjoy understanding systems at a low level, solving complex Linux problems, and building automation that makes engineering workflows more reliable.
 
 ## Technical Focus
 
-- **Linux & RHEL:** Enterprise Linux troubleshooting, package management, system services, boot flows, and platform maintenance.
-- **Linux Kernel:** Kernel issue analysis, patch backporting across RHEL releases, Git workflows, and regression-focused validation.
-- **Automation & Testing:** Python and Bash scripting, test automation, CI workflows, and repeatable engineering processes.
-- **Security & Reliability:** CVE remediation, vulnerability-related fixes, patching, and system-level debugging.
-- **Containers:** Exploring container technologies and platform-native workflows with Podman and related tooling.
+- **Linux & RHEL:** Enterprise Linux troubleshooting, package management, system services, boot flows, patching, and platform maintenance.
+- **Linux Kernel:** Kernel issue analysis, upstream patch backporting across RHEL releases, Git workflows, conflict resolution, and regression-focused validation.
+- **Security & Reliability:** CVE remediation, vulnerability-related fixes, source-level debugging, and system reliability.
+- **Automation & Testing:** Python and Bash scripting, Testing Farm workflows, CI automation, and repeatable validation.
+- **Containers:** Working with Podman and building knowledge of containerized environments and platform-native tooling.
 - **Open Source:** Collaborative development, code review, repository maintenance, and engineering practices.
 
 ## Technologies & Tools
@@ -30,10 +32,27 @@ I enjoy understanding systems at a low level, solving complex Linux problems, an
   <img src="https://img.shields.io/badge/RPM-CC0000?style=for-the-badge&logo=redhat&logoColor=white" alt="RPM" />
 </p>
 
-## Selected Projects
+## Selected Projects & Engineering Work
 
 ### [OVS ukey Automation](https://github.com/abhiwaycoder/ovs-ukey-automation)
-Automation and validation workflows for Open vSwitch ukey-related RPM checks, including GitHub Actions integration.
+
+An end-to-end Open vSwitch stale-UKEY fix validation project. It brings together regression checks, RPM packaging, GitHub Actions automation, and isolated runtime validation to make the build-and-test workflow repeatable.
+
+### Linux Kernel Backporting & CVE Remediation
+
+Professional engineering work at Red Hat involving analysis of upstream kernel fixes, backporting across RHEL minor releases, resolving source conflicts, maintaining commit metadata, and validating kernel updates.
+
+### Kernel Testing & Automation
+
+Building repeatable kernel validation workflows using Testing Farm and related tooling, with an emphasis on reliable test submission, build verification, and clear test evidence.
+
+## Education
+
+**MSc Computer Science — Complex and Intelligent Software Systems (CISS)**  
+University of Siegen, Germany · Incoming
+
+**Bachelor of Engineering — Computer Science**  
+Savitribai Phule Pune University (SPPU), India
 
 ## Engineering Approach
 
@@ -52,6 +71,12 @@ Automation and validation workflows for Open vSwitch ukey-related RPM checks, in
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=abhiwaycoder&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+</p>
+
+## Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhiwaycoder&theme=github-compact&hide_border=true" alt="GitHub contribution activity graph" />
 </p>
 
 ## Connect
